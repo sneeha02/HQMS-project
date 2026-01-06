@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Token Booking Dashboard</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Token Booking</h2>
+        <ul>
+            <button onclick="window.location.href='availabletoken.php'">Available Tokens</button>
+            <button onclick="window.location.href='currenttoken.php'">Current Token Number</button>
+            <button onclick="window.location.href='generatetoken.php'">Generate token</button>
+            <button onclick="window.location.href='bookdetails.php'">Booked Details</button>
+        </ul>
+    </div>
+    <div class="content">
+        <input type="text" class="search-bar" placeholder="Search for services...">
+        <div class="card">
+            <h3>Upcoming Tokens</h3>
+            <p></p>
+        </div>
+    </div>
+</body>
+</html>
